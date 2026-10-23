@@ -10,7 +10,7 @@ Individual AI tools already made a single developer faster. **Praxis** is what m
 
 **What it does.** Agents write code around the clock. Engineers organize that work: they set the task and the requirements, hold the shared contract between roles, configure the environment, then check and accept what comes back. Every result runs through a verification cycle — a "done" verdict isn't final the moment it's given; it gets re-checked at every next step. Every artifact carries a provenance record — version, author, reason, history — so it can be reconstructed from source, not just handed over as a finished file. This is not vibe-coding.
 
-The result: the same scope of work, delivered by a materially smaller team, faster, without a drop in quality. On one engagement built this way, Trustmark moved 22 of 24 applications from IBM AIX to Azure in under five months, within the original scope and budget.
+The result: the same scope of work, delivered by a materially smaller team, faster, without a drop in quality. On one engagement built this way, Fortune 500 Healthcare Enterprise has moved 22 of 24 applications from IBM AIX to Azure in under five months, within the original scope and budget.
 
 **Get it.** Praxis is open — read the method, run it, check it yourself before you take any of the above on faith.
 
