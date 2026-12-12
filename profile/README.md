@@ -25,9 +25,9 @@ The result: the same scope of work, delivered by a materially smaller team, fast
 | [flagridge-core](https://github.com/dfg-inc/flagridge-core) | Shared contracts and libraries |
 | [flagridge-runtime](https://github.com/dfg-inc/flagridge-runtime) | Local Runtime and role workflow tools |
 
-Start with the [website](https://praxis.dfuture.co) and [role guides](https://praxis.dfuture.co/docs/plugins/). Each teammate can use their own harness; shared artifacts connect their work across the delivery lifecycle.
+Start with the [website](https://flagridge.com) and [role guides](https://flagridge.com/docs/plugins/). Each teammate can use their own harness; shared artifacts connect their work across the delivery lifecycle.
 
-Quality Harness is public source. The separate **Quality Platform** is private and is being built for quality history across multiple projects. [Talk to us about the Platform](https://praxis.dfuture.co/enterprise?interest=quality-platform#contact).
+Quality Harness is public source. The separate **Quality Platform** is private and is being built for quality history across multiple projects. [Talk to us about the Platform](https://flagridge.com/enterprise?interest=quality-platform#contact).
 
 
 ## Built for regulated industries
