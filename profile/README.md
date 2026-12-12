@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Praxis by DFG" width="880"></p>
+<p align="center"><img src="assets/banner.svg" alt="Flagridge by DFG" width="880"></p>
 
 # Digital Future Group
 
